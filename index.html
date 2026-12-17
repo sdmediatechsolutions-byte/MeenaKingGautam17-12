@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GROW WITH GAUTAM – Stock Market Learning Community</title>
+<meta name="description" content="Join GROW WITH GAUTAM on Telegram – stock market education, market updates and risk-management learning. शेयर बाज़ार सीखें।">
+<meta name="theme-color" content="#06120d">
+<link rel="icon" href="logo.jpg">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1130731723296221');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1130731723296221&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+:root{
+  --bg:#06120d; --bg2:#0b1f17; --card:#0f2a1f; --line:#1c4a37;
+  --green:#19d37a; --green2:#0fa35c; --gold:#ffc83d; --red:#ff5d5d;
+  --text:#eafff4; --mut:#9dc2b0;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;
+  background:
+   radial-gradient(600px 300px at 80% -5%,rgba(25,211,122,.18),transparent 70%),
+   radial-gradient(500px 300px at 0% 30%,rgba(255,200,61,.07),transparent 70%),
+   linear-gradient(var(--bg),var(--bg2));}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+
+/* top bar */
+header{position:sticky;top:0;z-index:20;background:rgba(6,18,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 18px;max-width:760px;margin:auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.4px;font-size:15px}
+.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--green)}
+.brand span b{color:var(--green)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--mut);padding:7px 13px;font-size:13px;font-weight:700;cursor:pointer}
+.lang button.on{background:var(--green);color:#03150c}
+
+/* ticker */
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);background:#071a12;font-size:12.5px;font-weight:600}
+.ticker div{display:inline-block;padding:7px 0;animation:tick 32s linear infinite}
+.ticker i{font-style:normal;margin:0 16px;color:var(--mut)}
+.ticker .u{color:var(--green)} .ticker .d{color:var(--red)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* hero */
+.hero{text-align:center;padding:34px 0 18px}
+.logo{width:128px;height:128px;border-radius:50%;object-fit:cover;border:4px solid var(--green);box-shadow:0 0 0 6px rgba(25,211,122,.15),0 12px 40px rgba(25,211,122,.3);margin:0 auto 18px;display:block}
+.tag{display:inline-block;background:rgba(25,211,122,.12);border:1px solid var(--green2);color:var(--green);padding:5px 14px;border-radius:999px;font-size:12.5px;font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(30px,8.5vw,50px);line-height:1.1;font-weight:900;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--green)}
+.sub{color:var(--mut);margin:14px auto 0;max-width:560px;font-size:16.5px}
+.chart{margin:22px auto 0;max-width:560px;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:10px}
+.chart svg{display:block;width:100%;height:auto}
+.note-s{font-size:11px;color:var(--mut);margin-top:4px;text-align:right}
+
+/* CTA */
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin:24px auto 0;background:linear-gradient(135deg,var(--green),var(--green2));color:#03150c;border:0;border-radius:14px;padding:17px 20px;font-size:19px;font-weight:900;letter-spacing:.4px;cursor:pointer;box-shadow:0 10px 30px rgba(25,211,122,.35);animation:pulse 2s infinite;text-decoration:none}
+.cta:active{transform:scale(.98)}
+.cta svg{width:24px;height:24px;flex:none}
+@keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(25,211,122,.35)}50%{box-shadow:0 10px 44px rgba(25,211,122,.65)}}
+.free{font-size:13px;color:var(--mut);margin-top:10px;text-align:center}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:var(--gold)}
+.stat span{font-size:12px;color:var(--mut)}
+
+/* sections */
+section{padding:22px 0}
+h2{font-size:24px;margin-bottom:14px;font-weight:800}
+h2 em{font-style:normal;color:var(--green)}
+.grid{display:grid;gap:12px}
+.item{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px}
+.ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(25,211,122,.13);display:grid;place-items:center;font-size:21px}
+.item h3{font-size:16.5px;margin-bottom:2px}
+.item p{font-size:14.5px;color:var(--mut)}
+.steps{counter-reset:s;display:grid;gap:10px}
+.steps li{list-style:none;counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 58px;position:relative;font-size:15px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--green);color:#03150c;font-weight:900;display:grid;place-items:center}
+.final{text-align:center;background:linear-gradient(160deg,#0f3326,#0a1f17);border:1px solid var(--green2);border-radius:20px;padding:28px 18px;margin:10px 0 24px}
+.final p{color:var(--mut);margin-top:6px}
+
+/* disclaimer */
+.disc{border-top:1px solid var(--line);padding:20px 0 110px;font-size:12px;color:#7da392;line-height:1.6}
+.disc b{color:#a8c9b8}
+
+/* sticky bottom cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(6,18,13,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky .cta{margin:0 auto;padding:14px;font-size:17px;animation:none}
+
+.hp{position:absolute!important;left:-9999px;opacity:0;pointer-events:none;height:0;width:0}
+[data-l]{display:none}
+html[lang="hi"] [data-l="hi"]{display:revert}
+html[lang="en"] [data-l="en"]{display:revert}
+html[lang="hi"] span[data-l="hi"],html[lang="en"] span[data-l="en"]{display:inline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="brand">
+      <img src="logo.jpg" alt="Grow With Gautam logo">
+      <span>GROW WITH <b>GAUTAM</b></span>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="bhi" class="on" type="button">हिंदी</button>
+      <button id="ben" type="button">EN</button>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div>
+    <i class="u">NIFTY ▲</i><i class="d">BANKNIFTY ▼</i><i class="u">SENSEX ▲</i><i>LEARN</i><i class="u">RISK MANAGEMENT ▲</i><i>DISCIPLINE</i><i class="u">PATIENCE ▲</i><i>CHARTS</i>
+    <i class="u">NIFTY ▲</i><i class="d">BANKNIFTY ▼</i><i class="u">SENSEX ▲</i><i>LEARN</i><i class="u">RISK MANAGEMENT ▲</i><i>DISCIPLINE</i><i class="u">PATIENCE ▲</i><i>CHARTS</i>
+  </div></div>
+</header>
+
+<main class="wrap">
+
+<div class="hero">
+  <img class="logo" src="logo.jpg" alt="Gautam – GROW WITH GAUTAM">
+  <div class="tag">
+    <span data-l="hi">📈 शेयर बाज़ार सीखने वाली कम्युनिटी</span>
+    <span data-l="en">📈 Stock Market Learning Community</span>
+  </div>
+  <button class="cta joinbtn" type="button" style="margin:0 auto 16px">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1l3.9-18.2c.4-1.6-.6-2.2-1.6-1.8L1.2 9.9c-1.5.6-1.5 1.5-.3 1.9l5.8 1.8L20.2 5c.6-.4 1.2-.2.7.2z"/></svg>
+    <span data-l="hi">अभी जुड़ें – JOIN NOW</span><span data-l="en">JOIN NOW – It's Free</span>
+  </button>
+  <h1>GROW WITH <em>GAUTAM</em></h1>
+  <p class="sub">
+    <span data-l="hi">स्टॉक मार्केट को सही तरीके से समझें – मार्केट अपडेट, चार्ट की समझ और रिस्क मैनेजमेंट, सीधे Telegram पर।</span>
+    <span data-l="en">Understand the stock market the right way – market updates, chart basics and risk management, straight on Telegram.</span>
+  </p>
+
+  <div class="chart" aria-hidden="true">
+    <svg viewBox="0 0 400 150" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19d37a" stop-opacity=".45"/><stop offset="1" stop-color="#19d37a" stop-opacity="0"/></linearGradient></defs>
+      <g stroke="#1c4a37" stroke-width="1"><line x1="0" y1="37" x2="400" y2="37"/><line x1="0" y1="75" x2="400" y2="75"/><line x1="0" y1="113" x2="400" y2="113"/></g>
+      <path d="M0 125 L40 110 L75 118 L110 90 L150 98 L190 65 L230 78 L270 45 L310 55 L350 25 L400 18 L400 150 L0 150Z" fill="url(#g)"/>
+      <path d="M0 125 L40 110 L75 118 L110 90 L150 98 L190 65 L230 78 L270 45 L310 55 L350 25 L400 18" fill="none" stroke="#19d37a" stroke-width="3" stroke-linejoin="round"/>
+      <g stroke-width="3" stroke-linecap="round"><line x1="60" y1="100" x2="60" y2="135" stroke="#ff5d5d"/><line x1="130" y1="75" x2="130" y2="110" stroke="#19d37a"/><line x1="210" y1="52" x2="210" y2="88" stroke="#19d37a"/><line x1="290" y1="35" x2="290" y2="70" stroke="#19d37a"/></g>
+    </svg>
+    <div class="note-s"><span data-l="hi">*सिर्फ़ चित्रण – असली रिटर्न नहीं</span><span data-l="en">*Illustration only – not actual returns</span></div>
+  </div>
+
+  <p class="free"><span data-l="hi">🔒 100% फ्री Telegram चैनल • कोई पेमेंट नहीं</span><span data-l="en">🔒 100% free Telegram channel • No payment needed</span></p>
+</div>
+
+<div class="stats">
+  <div class="stat"><b>24×7</b><span><span data-l="hi">कम्युनिटी सपोर्ट</span><span data-l="en">Community</span></span></div>
+  <div class="stat"><b>Daily</b><span><span data-l="hi">मार्केट अपडेट</span><span data-l="en">Market Updates</span></span></div>
+  <div class="stat"><b>Free</b><span><span data-l="hi">जॉइनिंग</span><span data-l="en">To Join</span></span></div>
+</div>
+
+<section>
+  <h2><span data-l="hi">चैनल में आपको <em>क्या मिलेगा?</em></span><span data-l="en">What you get <em>inside</em></span></h2>
+  <div class="grid">
+    <div class="item"><div class="ic">📊</div><div>
+      <h3><span data-l="hi">डेली मार्केट अपडेट</span><span data-l="en">Daily Market Updates</span></h3>
+      <p><span data-l="hi">निफ्टी, बैंक निफ्टी और ज़रूरी स्टॉक्स पर रोज़ की जानकारी और व्यू।</span><span data-l="en">Daily views on Nifty, Bank Nifty and key stocks.</span></p></div></div>
+    <div class="item"><div class="ic">🎓</div><div>
+      <h3><span data-l="hi">बेसिक से एडवांस सीखें</span><span data-l="en">Learn Basics to Advanced</span></h3>
+      <p><span data-l="hi">कैंडलस्टिक, सपोर्ट-रेज़िस्टेंस और ट्रेंड – आसान भाषा में।</span><span data-l="en">Candlesticks, support-resistance and trends – in simple language.</span></p></div></div>
+    <div class="item"><div class="ic">🛡️</div><div>
+      <h3><span data-l="hi">रिस्क मैनेजमेंट</span><span data-l="en">Risk Management</span></h3>
+      <p><span data-l="hi">स्टॉप-लॉस, पोज़िशन साइज़िंग और पूंजी बचाने की आदतें।</span><span data-l="en">Stop-loss, position sizing and habits that protect your capital.</span></p></div></div>
+    <div class="item"><div class="ic">🧠</div><div>
+      <h3><span data-l="hi">ट्रेडिंग साइकोलॉजी</span><span data-l="en">Trading Psychology</span></h3>
+      <p><span data-l="hi">डर और लालच पर कंट्रोल, अनुशासन और धैर्य।</span><span data-l="en">Handle fear and greed with discipline and patience.</span></p></div></div>
+    <div class="item"><div class="ic">🤝</div><div>
+      <h3><span data-l="hi">सीखने वालों की कम्युनिटी</span><span data-l="en">A Community of Learners</span></h3>
+      <p><span data-l="hi">अपने सवाल पूछें और दूसरों के साथ सीखें।</span><span data-l="en">Ask your doubts and learn along with others.</span></p></div></div>
+  </div>
+</section>
+
+<section>
+  <h2><span data-l="hi">जुड़ना है <em>बहुत आसान</em></span><span data-l="en">Joining is <em>super easy</em></span></h2>
+  <ol class="steps">
+    <li><span data-l="hi">नीचे <b>JOIN NOW</b> बटन दबाएँ</span><span data-l="en">Tap the <b>JOIN NOW</b> button</span></li>
+    <li><span data-l="hi">Telegram खुलेगा – <b>Join Channel</b> पर टैप करें</span><span data-l="en">Telegram opens – tap <b>Join Channel</b></span></li>
+    <li><span data-l="hi">नोटिफिकेशन ऑन रखें ताकि कोई अपडेट मिस न हो</span><span data-l="en">Keep notifications on so you never miss an update</span></li>
+  </ol>
+</section>
+
+<div class="final">
+  <h2><span data-l="hi">सीखना आज से शुरू करें 🚀</span><span data-l="en">Start learning today 🚀</span></h2>
+  <p><span data-l="hi">सही जानकारी + अनुशासन = बेहतर फैसले।</span><span data-l="en">Right knowledge + discipline = better decisions.</span></p>
+  <button class="cta joinbtn" type="button" style="animation:none">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1l3.9-18.2c.4-1.6-.6-2.2-1.6-1.8L1.2 9.9c-1.5.6-1.5 1.5-.3 1.9l5.8 1.8L20.2 5c.6-.4 1.2-.2.7.2z"/></svg>
+    <span data-l="hi">अभी जुड़ें – JOIN NOW</span><span data-l="en">JOIN NOW</span>
+  </button>
+</div>
+
+<!-- honeypot: real users never see or touch this; bots that auto-click everything will -->
+<a class="hp" id="honey" href="#" tabindex="-1" aria-hidden="true">join</a>
+
+<footer class="disc">
+  <p><b><span data-l="hi">अस्वीकरण (Disclaimer):</span><span data-l="en">Disclaimer:</span></b>
+  <span data-l="hi">इस पेज और चैनल की सामग्री केवल शैक्षणिक उद्देश्य के लिए है, यह निवेश या ट्रेडिंग सलाह नहीं है। शेयर बाज़ार में निवेश जोखिमों के अधीन है और नुकसान हो सकता है; किसी भी रिटर्न या मुनाफ़े की गारंटी नहीं दी जाती। निवेश से पहले अपने SEBI-पंजीकृत सलाहकार से परामर्श करें और अपना खुद का रिसर्च करें।</span>
+  <span data-l="en">Content on this page and channel is for educational purposes only and is not investment or trading advice. Investments in securities markets are subject to risk and losses can occur; no returns or profits are guaranteed. Consult a SEBI-registered advisor and do your own research before investing.</span></p>
+  <p style="margin-top:10px">© <span id="yr"></span> GROW WITH GAUTAM</p>
+</footer>
+</main>
+
+<div class="sticky" id="sticky">
+  <button class="cta joinbtn" type="button">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1l3.9-18.2c.4-1.6-.6-2.2-1.6-1.8L1.2 9.9c-1.5.6-1.5 1.5-.3 1.9l5.8 1.8L20.2 5c.6-.4 1.2-.2.7.2z"/></svg>
+    <span data-l="hi">अभी जुड़ें – JOIN NOW</span><span data-l="en">JOIN NOW</span>
+  </button>
+</div>
+
+<script>
+(function(){
+  var TG_URL = "https://t.me/+NS8qSRqi01BiODhl";
+  var STORE_KEY = "gwg_sub_sent";
+
+  /* ---------- Language toggle ---------- */
+  var root = document.documentElement;
+  function setLang(l){
+    root.lang = l;
+    document.getElementById('bhi').classList.toggle('on', l==='hi');
+    document.getElementById('ben').classList.toggle('on', l==='en');
+    try{ localStorage.setItem('gwg_lang', l); }catch(e){}
+  }
+  document.getElementById('bhi').onclick = function(){ setLang('hi'); };
+  document.getElementById('ben').onclick = function(){ setLang('en'); };
+  try{ var s = localStorage.getItem('gwg_lang'); if(s==='en'||s==='hi') setLang(s); }catch(e){}
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* ---------- Sticky CTA after scroll ---------- */
+  var sticky = document.getElementById('sticky');
+  function onScroll(){ sticky.classList.toggle('show', window.scrollY > 420); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* ---------- Fake / bot click protection ---------- */
+  var t0 = Date.now();
+  var humanSignals = 0;           // real interaction proof
+  var lastTouch = 0;
+  var lastClick = 0;
+  var bot = false;
+
+  // 1) Headless / automation detection
+  try{
+    if (navigator.webdriver) bot = true;
+    if (/HeadlessChrome|PhantomJS|Puppeteer|Playwright|Selenium|python-requests|curl|bot|crawl|spider/i.test(navigator.userAgent)) bot = true;
+    if (!navigator.languages || navigator.languages.length === 0) bot = true;
+    if (window.outerWidth === 0 && window.outerHeight === 0) bot = true;
+  }catch(e){}
+
+  // 2) Count genuine human interaction (scroll / touch / mouse move / key)
+  function sig(){ humanSignals++; }
+  ['touchstart','touchmove','mousemove','scroll','keydown','wheel'].forEach(function(ev){
+    window.addEventListener(ev, function(e){ if(e.isTrusted) sig(); }, {passive:true});
+  });
+  window.addEventListener('touchstart', function(){ lastTouch = Date.now(); }, {passive:true});
+
+  // 3) Honeypot – only a script/bot would activate this hidden link
+  document.getElementById('honey').addEventListener('click', function(e){ e.preventDefault(); bot = true; });
+
+  // 4) Only ONE Subscribe event per visitor (survives refresh / double-tap)
+  function alreadySent(){
+    try{ return sessionStorage.getItem(STORE_KEY) === '1' || localStorage.getItem(STORE_KEY) === '1'; }catch(e){ return false; }
+  }
+  function markSent(){
+    try{ sessionStorage.setItem(STORE_KEY,'1'); localStorage.setItem(STORE_KEY,'1'); }catch(e){}
+  }
+
+  var redirected = false;
+  function go(){
+    if (redirected) return;
+    redirected = true;
+    window.location.href = TG_URL;
+  }
+
+  function onJoin(e){
+    e.preventDefault();
+    var now = Date.now();
+    if (now - lastClick < 1200) return;      // debounce double-taps
+    lastClick = now;
+
+    // Genuine human check
+    var elapsed = now - t0;
+    var human = e.isTrusted === true &&      // real user-generated event
+                !bot &&
+                elapsed > 1500 &&            // not an instant click on page load
+                humanSignals >= 2;           // some real scroll/touch/mouse activity
+
+    // Users are never blocked from joining – only the Pixel event is filtered.
+    if (human && !alreadySent() && typeof fbq === 'function'){
+      markSent();
+      var eid = 'sub_' + now + '_' + Math.random().toString(36).slice(2,9);
+      fbq('track', 'Subscribe', {content_name: 'GROW WITH GAUTAM Telegram', content_category: 'Telegram Channel'}, {eventID: eid});
+      setTimeout(go, 450);                   // give the pixel time to send
+    } else {
+      go();
+    }
+  }
+
+  var btns = document.querySelectorAll('.joinbtn');
+  for (var i=0;i<btns.length;i++) btns[i].addEventListener('click', onJoin);
+})();
+</script>
+</body>
+</html>
